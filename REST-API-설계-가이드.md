@@ -54,46 +54,38 @@ GOOD: `http://api.example.com/students/3248234/courses/2005/fall`
 
 ### 의미에 맞는 HTTP status를 리턴한다
 
-    BAD
+BAD
     
-    ```
     HTTP/1.1 200 OK
     {
         "result" : false,
         "status" : 400
     }
-    ```
     
-    GOOD
+GOOD
     
-    ```
     HTTP/1.1 400 Bad Request
     {
         "msg" : "check your parameter"
     }
-    ```
+
 ### HTTP status만으로 상태 에러를 나타낸다
 
-    BAD
-    
-    ```
+BAD
+   
     HTTP/1.1 404 Not Found
     {
         "code" : 404,
         "error_code": -765
     }
-    ```
     
-    GOOD
+GOOD
     
-    ```
     HTTP/1.1 404 Not Found
     {
         "code" : -765,
         "more_info" : "https://api.test.com/errors/-765"
     }
-    ```
-    
 
 ---
 
