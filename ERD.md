@@ -1,3 +1,4 @@
+## 2022.07.21
 <img width="930" alt="Screen Shot 2022-07-21 at 7 00 02 PM" src="https://user-images.githubusercontent.com/42828602/180187156-51a717eb-af8f-43e9-8b5a-91f9e949552f.png">
 
 (2022.07.21) 업데이트 
@@ -5,7 +6,11 @@
 2. orders_menu_group, orders_menu_option 제거 : orders_menu의 menu_option 컬럼에 json 형식으로 데이터 저장
 
 
+## 2022.06.30
 ![Untitled](https://user-images.githubusercontent.com/101194263/176351797-22604c45-0522-4068-b576-8c01418060cb.png)
+
+(2022.06.30) 병길 ERD
+
 장점
 
 - 역할을 분리할 수 있다
@@ -15,6 +20,8 @@
 - 인증을 한 곳에서 처리할 수 있다
 ---
 <img width="1407" alt="스크린샷 2022-06-27 오후 7 53 28" src="https://user-images.githubusercontent.com/101194263/176351911-2c8adf57-e101-49a1-8b83-417ee3fb26b3.png">
+
+(2022.06.30) 태균 ERD
 
 장점
 
