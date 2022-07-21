@@ -2,43 +2,43 @@
 
 ### 계층관계를 나타낼 때는 /(slash) 구분자를 사용해야한다.
 
-BAD:    `http://api.example.com/shapes_polygons_quadrilaterals_squares`
+_BAD : `http://api.example.com/shapes_polygons_quadrilaterals_squares`
 
 GOOD: `http://api.example.com/shapes/polygons/quadrilaterals/squares`
 
 ### 마지막에 `/`(slash) 포함하지 않는다.
 
-BAD:    `http://api.example.com/firstProject/`
+_BAD : `http://api.example.com/firstProject/`
 
 GOOD: `http://api.example.com/firstProject`
 
 ### 소문자를 사용한다.
 
-BAD:    `http://api.example.com/FIRST-PROJECT`
+_BAD : `http://api.example.com/FIRST-PROJECT`
 
 GOOD: `http://api.example.com/first-project`
 
 ### _(underbar) 대신 -(dash)를 사용한다.
 
-BAD:    `http://api.example.com/first_project`
+_BAD : `http://api.example.com/first_project`
 
 GOOD: `http://api.example.com/first-project`
 
 ### URI에 작성되는 영어를 복수형으로 작성한다.
 
-BAD:    `http://api.example.com/student`
+_BAD : `http://api.example.com/student`
 
 GOOD: `http://api.example.com/students`
 
 ### CURD 행위는 URL에 포함하지 않는다.
 
-BAD:    `http://api.example.com/students/post`
+_BAD : `http://api.example.com/students/post`
 
 GOOD: `http://api.example.com/students`
 
 ### 파일 확장자는 URI에 포함시키지 않는다.
 
-BAD:    `http://api.example.com/students/3248234/courses/2005/fall.json`
+_BAD : `http://api.example.com/students/3248234/courses/2005/fall.json`
 
 GOOD: `http://api.example.com/students/3248234/courses/2005/fall`
 
